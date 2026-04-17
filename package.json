@@ -1,0 +1,29 @@
+{
+  "name": "express-api-study",
+  "version": "1.0.0",
+  "description": "Express and TypeScript API study project",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/server.js",
+    "dev": "nodemon --exec ts-node server.ts"
+  },
+  "dependencies": {
+    "@types/mongoose": "^5.11.96",
+    "@types/sequelize": "^4.28.20",
+    "@types/sqlite3": "^3.1.11",
+    "axios": "^1.15.0",
+    "express": "^4.18.2",
+    "mongoose": "^9.4.1",
+    "mysql2": "^3.22.0",
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "nodemon": "^3.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
